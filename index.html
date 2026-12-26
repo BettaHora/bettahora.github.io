@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BettaHora: lista de fundadores</title>
+<meta name="description" content="Alimentador automático feito para betta. Porção pequena, na hora marcada. Entre na lista dos 20 fundadores pelo WhatsApp.">
+<meta name="theme-color" content="#0f4a50">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="BettaHora: na hora certa, na dose certa">
+<meta property="og:description" content="Alimentador automático feito para betta. São 20 lugares na lista de fundadores.">
+<meta property="og:url" content="https://bettahora.github.io/">
+<meta property="og:image" content="https://bettahora.github.io/midia/compartilhar.jpg">
+<link rel="canonical" href="https://bettahora.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f4a50'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f0805f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wdth,wght@6..12,75..125,400..1000&display=swap">
+<style>
+:root{--fundo:#0f4a50;--fundo2:#0a363b;--agua:#2f8b94;--ceu:#d9e7ea;--claro:#eef5f6;--coral:#f0805f;--tinta:#12302f;--suave:#3f5c5b;--margem:clamp(1.25rem,5vw,5rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ceu);color:var(--tinta);font:400 1.125rem/1.55 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:900;font-stretch:118%;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5.2vw,4rem)}
+h3{font-size:1.35rem;font-weight:850;line-height:1.2}
+video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.miolo{padding-inline:var(--margem);max-width:86rem;margin-inline:auto}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.8rem 1.7rem;border:0;border-radius:99px;background:var(--coral);color:#12201f;font:850 1.125rem/1.2 "Nunito Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.botao:hover{background:#ff9879}
+
+/* abertura */
+.abertura{position:relative;min-height:100svh;background:var(--agua);color:#fff;overflow:hidden;display:flex;flex-direction:column}
+.abertura video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.abertura::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,52,57,.86),rgba(8,52,57,.6) 38%,rgba(8,52,57,0) 62%)}
+.abertura>:not(video){position:relative;z-index:1}
+.topo{display:flex;justify-content:space-between;align-items:center;width:100%;padding-block:1.4rem}
+.marca{font-weight:900;font-size:1.5rem;letter-spacing:-.02em;text-decoration:none}
+.topo a:last-child{font-weight:750;text-underline-offset:.25em}
+.fala{width:100%;margin-block:auto;padding-block:2rem 4rem}
+.fala h1{font-size:clamp(2.7rem,5.3vw,5.2rem);max-width:10.5em}
+.fala p{max-width:30rem;margin:1.5rem 0 2rem;font-size:1.25rem;line-height:1.45}
+.fala small{display:block;margin-top:1rem;font-size:1rem}
+
+/* problema */
+.problema{padding-block:clamp(5rem,11vw,10rem);display:grid;gap:2rem 5rem}
+.problema p+p{margin-top:1.1rem}
+@media(min-width:60rem){.problema{grid-template-columns:1.25fr 1fr;align-items:end}}
+
+/* vídeo */
+.filme{background:var(--claro);padding-block:clamp(4rem,8vw,7rem)}
+.filme-topo{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between;align-items:end;margin-bottom:2rem}
+.escolha{display:flex;gap:.4rem;padding:.3rem;border-radius:99px;background:var(--ceu)}
+.escolha button{min-height:2.75rem;padding:.4rem 1.15rem;border:0;border-radius:99px;background:none;color:var(--tinta);font:750 1rem "Nunito Sans",system-ui,sans-serif;cursor:pointer}
+.escolha button[aria-pressed=true]{background:var(--fundo);color:#fff}
+#filme{width:100%;aspect-ratio:16/9;background:var(--ceu);border-radius:1.25rem}
+#filme.emPe{aspect-ratio:9/16;max-height:85svh;width:auto;margin-inline:auto}
+.nota{margin-top:1rem;color:var(--suave);font-size:1rem;max-width:44rem}
+
+/* como funciona */
+.passos{padding-block:clamp(4.5rem,9vw,8rem)}
+.passos ol{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
+.passos video{width:100%;aspect-ratio:3/4.4;object-fit:cover;border-radius:1.25rem;background:#c9dce0}
+.passos h3{margin:1.15rem 0 .35rem}
+.passos p{color:var(--suave);font-size:1.05rem;line-height:1.45}
+@media(max-width:60rem){.passos ol{grid-template-columns:1fr 1fr;gap:2.25rem 1rem}}
+
+/* comparação */
+.compara{background:var(--claro);padding-block:clamp(4.5rem,9vw,8rem);margin-bottom:clamp(4.5rem,9vw,8rem)}
+.compara h2{max-width:14em}
+.compara .abre{max-width:42rem;margin:1.5rem 0 3rem;font-size:1.25rem;line-height:1.45}
+table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed}
+th,table td{padding:1.15rem 1.4rem;vertical-align:top;line-height:1.4}
+thead th{font-weight:850;font-size:1.25rem}
+tbody th{padding-left:0;font-weight:750}
+tbody tr>*{border-top:2px solid #c6d9dd}
+tbody td:nth-child(2){color:var(--suave)}
+tr>:nth-child(3){background:var(--fundo);color:#fff;border-color:#2c676d;font-weight:650}
+thead tr>:nth-child(3){border-radius:1.25rem 1.25rem 0 0;font-weight:900}
+tbody tr:last-child>:nth-child(3){border-radius:0 0 1.25rem 1.25rem}
+@media(max-width:46rem){
+ table{font-size:1rem}thead td{display:none}thead tr{display:grid;grid-template-columns:1fr 1fr}
+ tbody tr{display:grid;grid-template-columns:1fr 1fr}
+ tbody th{grid-column:1/-1;padding:1rem 0 .4rem;border:0}
+ tbody td,thead th{padding:.8rem .9rem;border:0}thead th{font-size:1.05rem;padding-left:0}
+ tbody td:nth-child(2){padding-left:0}
+ tr>:nth-child(3),thead tr>:nth-child(3),tbody tr:last-child>:nth-child(3){border-radius:.9rem;padding-left:.9rem}
+}
+
+/* detalhes */
+.detalhes{padding-bottom:clamp(5rem,10vw,9rem)}
+.detalhes dl{margin-top:2.75rem;display:grid;grid-template-columns:1fr 1fr;gap:2.25rem 5rem}
+.detalhes dt{font-size:1.35rem;font-weight:850;line-height:1.25}
+.detalhes dd{margin-top:.35rem;color:var(--suave);max-width:32rem}
+@media(max-width:46rem){.detalhes dl{grid-template-columns:1fr;gap:1.75rem}}
+
+/* lista */
+.lista{position:relative;background:linear-gradient(var(--agua),var(--fundo) 34rem,var(--fundo2));color:#fff;padding-block:clamp(7rem,12vw,10rem) clamp(5rem,9vw,8rem)}
+.onda{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(28px,5vw,70px);fill:var(--agua);display:block}
+.lista h2{max-width:13em;font-size:clamp(2.4rem,6.4vw,5.2rem)}
+.lista .intro{max-width:38rem;margin-top:1.25rem;font-size:1.25rem;line-height:1.45}
+.graos{display:grid;grid-template-columns:repeat(10,1fr);gap:1.6rem .8rem;margin:3.5rem 0 1rem;padding:0;border:0}
+.graos button{justify-self:center;width:clamp(3.5rem,5.6vw,4.9rem);aspect-ratio:1;border:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,#f79c7d,#e0694a 58%,#c5532f);color:#1c1210;font:900 1.35rem "Nunito Sans",system-ui,sans-serif;cursor:pointer;translate:0 var(--y);animation:boiar 4.5s ease-in-out var(--d) infinite alternate;transition:scale .2s}
+.graos button:hover{scale:1.08}
+.graos button[aria-pressed=true]{background:#fff;color:var(--fundo);scale:1.18;box-shadow:0 0 0 .35rem rgba(255,255,255,.28)}
+.graos button:disabled{background:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4);color:rgba(255,255,255,.75);text-decoration:line-through;cursor:default;animation:none}
+.graos button:focus-visible{outline-color:#fff}
+@keyframes boiar{from{transform:translateY(-4px) rotate(-3deg)}to{transform:translateY(5px) rotate(3deg)}}
+@media(max-width:60rem){.graos{grid-template-columns:repeat(5,1fr);gap:1.4rem .3rem}.graos button{translate:0 calc(var(--y)*.45)}.graos button[aria-pressed=true]{scale:1.1}}
+form{display:grid;grid-template-columns:minmax(0,24rem) auto;gap:1rem;justify-content:start;align-items:end;margin-top:3rem}
+label{font-weight:750}
+input{display:block;width:100%;min-height:3.5rem;margin-top:.45rem;padding:.7rem 1.1rem;border:2px solid transparent;border-radius:.9rem;background:#fff;color:var(--tinta);font:600 1.125rem "Nunito Sans",system-ui,sans-serif}
+.entra{margin-top:1.25rem;max-width:40rem;color:#d3e6e8}
+#aviso{margin-top:1.1rem;min-height:1.6em;font-weight:650}
+.zap{margin-top:.6rem}
+.zap a{font-weight:850;text-underline-offset:.25em;white-space:nowrap}
+@media(max-width:46rem){form{grid-template-columns:1fr}}
+.ganha{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 3rem;margin-top:5rem;padding-top:3rem;border-top:2px solid rgba(255,255,255,.22)}
+.ganha p{margin-top:.4rem;color:#d3e6e8}
+@media(max-width:60rem){.ganha{grid-template-columns:1fr}}
+
+/* perguntas */
+.duvidas{padding-block:clamp(4.5rem,9vw,8rem);display:grid;gap:2.5rem 5rem}
+@media(min-width:60rem){.duvidas{grid-template-columns:1fr 1.6fr}}
+details{border-bottom:2px solid #b7cfd4}
+summary{padding:1.15rem 2.5rem 1.15rem 0;font-weight:800;font-size:1.2rem;line-height:1.3;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:.3rem;top:.75rem;font-size:1.7rem;font-weight:500}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 2rem 1.4rem 0;color:var(--suave);max-width:40rem}
+
+footer{background:var(--fundo2);color:#d3e6e8;padding-block:3rem 3.5rem}
+footer .miolo{display:flex;flex-wrap:wrap;gap:1.5rem 4rem;justify-content:space-between}
+footer strong{display:block;color:#fff;font-size:1.5rem;font-weight:900}
+footer p{max-width:36rem;font-size:1rem}
+
+.fixo{display:none}
+@media(max-width:46rem){
+ .abertura::after{background:linear-gradient(rgba(8,52,57,.25),rgba(8,52,57,0) 22%,rgba(8,52,57,0) 38%,rgba(8,52,57,.88) 66%)}
+ .fala{margin-bottom:0;padding-bottom:2.5rem}
+ .fala h1{font-size:clamp(2.3rem,10.6vw,3.2rem)}
+ .fala p{font-size:1.1rem;margin:1rem 0 1.4rem}
+ .fala .botao{width:100%}
+ .fixo{display:flex;position:fixed;z-index:5;left:1rem;right:1rem;bottom:calc(.9rem + env(safe-area-inset-bottom));box-shadow:0 6px 24px rgba(10,54,59,.35);transition:transform .25s,visibility .25s}
+ .fixo.some{transform:translateY(160%);visibility:hidden}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.graos button{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="abertura">
+  <video id="hero" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <div class="topo miolo"><a class="marca" href="#">BettaHora</a><a href="#lista">Lista de fundadores</a></div>
+  <div class="fala miolo">
+    <h1>Seu betta come na hora. Mesmo com você longe.</h1>
+    <p>O BettaHora é um alimentador automático feito para betta: solta uma porção pequena de grãos nos horários que você marcar.</p>
+    <a class="botao" href="#lista">Quero ser fundador</a>
+    <small>São 20 lugares. Entrar na lista não custa nada.</small>
+  </div>
+</header>
+
+<main>
+<section class="problema miolo">
+  <h2>Betta come pouco. Difícil é acertar esse pouco todo dia.</h2>
+  <div>
+    <p>Tem o dia em que você sai cedo, o plantão que se estende, o fim de semana na casa da família. E tem o vizinho de boa vontade que despeja meia tampa de ração “para garantir”.</p>
+    <p>Num aquário pequeno, a sobra vai para o fundo e suja a água. O BettaHora nasceu para isso: pouco, na hora, sem depender da memória de ninguém.</p>
+  </div>
+</section>
+
+<section class="filme" aria-labelledby="t-filme">
+  <div class="miolo">
+    <div class="filme-topo">
+      <h2 id="t-filme">Veja em um minuto</h2>
+      <div class="escolha" role="group" aria-label="Versão do vídeo">
+        <button type="button" data-v="narrado" aria-pressed="true">Com narração</button>
+        <button type="button" data-v="musica" aria-pressed="false">Só com música</button>
+      </div>
+    </div>
+    <video id="filme" controls playsinline preload="none" poster="midia/narrado.jpg" src="midia/narrado.mp4"></video>
+    <p class="nota">O vídeo é uma animação feita a partir do projeto 3D. O aplicativo que aparece nele ainda não está pronto.</p>
+  </div>
+</section>
+
+<section class="passos miolo">
+  <h2>Você enche o pote. Ele cuida da hora.</h2>
+  <ol>
+    <li><video data-clipe="encha" muted loop playsinline preload="none" poster="midia/encha.jpg" aria-hidden="true"></video><h3>Encha o pote</h3><p>Ração em grãos pequenos, direto no funil. A tampa fica presa por um cordão e não cai na água.</p></li>
+    <li><video data-clipe="encaixe" muted loop playsinline preload="none" poster="midia/encaixe.jpg" aria-hidden="true"></video><h3>Encaixe no vidro</h3><p>O gancho em degraus foi desenhado para vidros de 3 a 6 mm, sem moldura. O corpo fica do lado de fora.</p></li>
+    <li><video data-clipe="programe" muted loop playsinline preload="none" poster="midia/programe.jpg" aria-hidden="true"></video><h3>Marque os horários</h3><p>Pelo celular, de onde você estiver. Também dá para pedir uma porção extra.</p></li>
+    <li><video data-clipe="disco" muted loop playsinline preload="none" poster="midia/disco.jpg" aria-hidden="true"></video><h3>Ele solta a porção</h3><p>Um disco gira e leva poucos grãos por vez até a água. O resto da ração continua no pote.</p></li>
+  </ol>
+</section>
+
+<section class="compara">
+  <div class="miolo">
+    <h2>Uma porção pequena por vez. Essa é a diferença.</h2>
+    <p class="abre">Muitos alimentadores automáticos usam um tambor que gira e despeja ração por uma abertura. Para um aquário cheio de peixes, resolve. Para um betta sozinho, costuma ser comida demais.</p>
+    <table>
+      <thead><tr><td></td><th scope="col">Alimentador comum de tambor</th><th scope="col">BettaHora</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Quanto cai</th><td>O que passar pela abertura naquele giro</td><td>O que cabe em um furo de 2 mm: de 6 a 9 grãos, pela nossa estimativa</td></tr>
+        <tr><th scope="row">Como dosa</th><td>Você regula a abertura e testa no olho</td><td>Um disco mede a porção e fecha a saída em seguida</td></tr>
+        <tr><th scope="row">Para quem foi pensado</th><td>Peixes e aquários de vários tamanhos</td><td>Um betta em aquário pequeno</td></tr>
+        <tr><th scope="row">Limite por dia</th><td>Nem sempre tem</td><td>Você escolhe, e ele não passa disso</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">Comparação com modelos simples de tambor. Os recursos variam de marca para marca. A contagem de grãos do BettaHora ainda será confirmada nos testes.</p>
+  </div>
+</section>
+
+<section class="detalhes miolo">
+  <h2>Pensado para quem tem betta em casa</h2>
+  <dl>
+    <div><dt>A internet caiu, ele come igual</dt><dd>Os horários ficam gravados no aparelho. A internet só serve para mudar horários e receber avisos.</dd></div>
+    <div><dt>Sem fio pendurado no aquário</dt><dd>Funciona com bateria interna e recarrega por USB-C, fora do aquário.</dd></div>
+    <div><dt>Limite de porções por dia</dt><dd>Mesmo que alguém aperte o botão várias vezes, ele para no limite que você escolheu.</dd></div>
+    <div><dt>Dia de jejum</dt><dd>Se você faz jejum semanal, marque o dia e ele pula as refeições.</dd></div>
+    <div><dt>Avisa antes de virar problema</dt><dd>Bateria fraca, ração perto do fim e refeição pulada aparecem nos avisos.</dd></div>
+    <div><dt>Som só quando você quer</dt><dd>Escolha quais avisos tocam e deixe a noite em silêncio.</dd></div>
+  </dl>
+</section>
+
+<section class="lista" id="lista">
+  <svg class="onda" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C180 8 330 8 520 34s360 34 540 8 280-22 380-2v30H0z"/></svg>
+  <div class="miolo">
+    <h2>São 20 grãos. Um deles é o seu.</h2>
+    <p class="intro">A primeira edição do BettaHora terá só 20 unidades numeradas. Ao se inscrever, você entra para a lista de fundadores. Escolha o número que quer e mande pelo WhatsApp.</p>
+    <div class="graos" role="group" aria-label="Escolha o número da sua unidade"></div>
+    <form id="form">
+      <label>Seu nome<input id="nome" name="nome" autocomplete="given-name" maxlength="40"></label>
+      <button class="botao" type="submit">Entrar na lista de fundadores</button>
+    </form>
+    <p class="entra">O botão abre o WhatsApp com a mensagem pronta. Quando respondermos, seu nome entra na lista de fundadores. É de graça e sem compromisso de compra.</p>
+    <p id="aviso" role="status">Nenhum número escolhido. Você também pode entrar sem escolher.</p>
+    <p class="zap">Prefere conversar antes? <a href="https://wa.me/5586995819699?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20BettaHora.">(86) 99581-9699</a></p>
+    <div class="ganha">
+      <div><h3>Você compra antes</h3><p>Quando a pré-venda abrir, a lista de fundadores recebe o convite 48 horas antes do público.</p></div>
+      <div><h3>Preço de fundador</h3><p>As 20 primeiras unidades vão custar menos do que o preço depois do lançamento.</p></div>
+      <div><h3>Fala direto com quem faz</h3><p>Você acompanha o desenvolvimento e conta o que o seu aquário precisa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="duvidas miolo">
+  <h2>Antes de entrar na lista</h2>
+  <div>
+    <details open><summary>O BettaHora já está à venda?</summary><p>Ainda não. O desenho está pronto, e agora falta montar e testar as primeiras unidades e criar o aplicativo. A lista serve para avisar você primeiro.</p></details>
+    <details><summary>Preciso pagar para entrar?</summary><p>Não. Entrar na lista é de graça e não obriga você a comprar. Se decidir que não quer mais, é só avisar.</p></details>
+    <details><summary>Quando ele chega e quanto vai custar?</summary><p>A data e o preço serão enviados à lista quando os testes terminarem. Preferimos testar primeiro e prometer depois.</p></details>
+    <details><summary>Serve para qualquer ração?</summary><p>Ele foi desenhado para grãos pequenos, com menos de 1 mm. Flocos não funcionam bem nesse mecanismo.</p></details>
+    <details><summary>Serve no meu aquário?</summary><p>O gancho foi desenhado para vidro de 3 a 6 mm, sem moldura e com a borda livre. Se o seu tem tampa ou moldura, mande uma foto pelo WhatsApp.</p></details>
+    <details><summary>O que vocês fazem com o meu nome e número?</summary><p>Usamos só para falar com você sobre o BettaHora. Esta página não guarda nada: seus dados chegam apenas pela mensagem que você envia.</p></details>
+  </div>
+</section>
+</main>
+
+<footer><div class="miolo">
+  <div><strong>BettaHora</strong>Na hora certa, na dose certa.</div>
+  <p>Produto em desenvolvimento. As imagens são ilustrativas e as características podem mudar até o lançamento.</p>
+</div></footer>
+
+<a class="botao fixo some" href="#lista">Quero ser fundador</a>
+
+<script>
+// ===== Para você atualizar =====
+const WHATSAPP = '5586995819699';
+const OCUPADOS = [];            // números já reservados. Exemplo: [1, 7, 12]
+// ===============================
+
+const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const estreito = matchMedia('(max-width: 46rem)');
+
+// abertura: troca o vídeo conforme a tela e suaviza a repetição
+const hero = document.getElementById('hero');
+function abrir(){
+  const n = estreito.matches ? 'hero-v' : 'hero-h';
+  hero.poster = `midia/${n}.jpg`;
+  if (!calmo) { hero.src = `midia/${n}.mp4`; hero.play().catch(() => {}); }
+}
+hero.addEventListener('timeupdate', () => { if (hero.duration - hero.currentTime < .6) hero.style.opacity = 0; });
+hero.addEventListener('ended', () => { hero.currentTime = 0; hero.play().catch(() => {}); });
+hero.addEventListener('playing', () => hero.style.opacity = 1);
+estreito.addEventListener('change', abrir); abrir();
+
+// vídeo principal
+const filme = document.getElementById('filme');
+document.querySelectorAll('.escolha button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.escolha button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const emPe = b.dataset.v === 'musica' && estreito.matches;
+  const n = b.dataset.v === 'narrado' ? 'narrado' : emPe ? 'musica-v' : 'musica-h';
+  filme.classList.toggle('emPe', emPe);
+  filme.poster = `midia/${n}.jpg`; filme.src = `midia/${n}.mp4`; filme.play().catch(() => {});
+});
+
+// trechos curtos: só carregam e tocam quando aparecem
+if (!calmo) {
+  const olho = new IntersectionObserver(l => l.forEach(({target: v, isIntersecting}) => {
+    if (isIntersecting) { if (!v.src) v.src = `midia/${v.dataset.clipe}.mp4`; v.play().catch(() => {}); } else v.pause();
+  }), {threshold: .25});
+  document.querySelectorAll('[data-clipe]').forEach(v => olho.observe(v));
+}
+
+// os 20 lugares
+let numero = null;
+const graos = document.querySelector('.graos'), aviso = document.getElementById('aviso');
+for (let i = 1; i <= 20; i++) {
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = i;
+  b.style.setProperty('--y', `${[0, 14, -8, 10, -4, 16, 2, -10, 12, -2][(i * 3) % 10]}px`);
+  b.style.setProperty('--d', `${-(i * 1.7) % 4.5}s`);
+  if (OCUPADOS.includes(i)) { b.disabled = true; b.setAttribute('aria-label', `${i}, reservado`); }
+  else b.setAttribute('aria-pressed', false);
+  b.onclick = () => {
+    numero = numero === i ? null : i;
+    graos.querySelectorAll('button:not(:disabled)').forEach(x => x.setAttribute('aria-pressed', x === b && numero === i));
+    aviso.textContent = numero ? `Número ${numero} escolhido. Ele fica reservado quando confirmarmos pelo WhatsApp.` : 'Nenhum número escolhido. Você também pode entrar sem escolher.';
+  };
+  graos.append(b);
+}
+document.getElementById('form').onsubmit = e => {
+  e.preventDefault();
+  const nome = document.getElementById('nome').value.trim();
+  const t = `Olá! Quero entrar na lista de fundadores do BettaHora.${nome ? ` Meu nome é ${nome}.` : ''}${numero ? ` Gostaria do número ${numero}.` : ''}`;
+  const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+  if (!window.open(url, '_blank')) location.href = url;
+};
+
+// botão fixo no celular: some na abertura e na lista
+const fixo = document.querySelector('.fixo'), vistos = new Set();
+const vigia = new IntersectionObserver(l => { l.forEach(x => x.isIntersecting ? vistos.add(x.target) : vistos.delete(x.target)); fixo.classList.toggle('some', vistos.size > 0); });
+[document.querySelector('.abertura'), document.getElementById('lista')].forEach(x => vigia.observe(x));
+</script>
+</body>
+</html>
