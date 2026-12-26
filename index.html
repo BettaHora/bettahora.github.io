@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BettaHora: lista de fundadores</title>
-<meta name="description" content="Alimentador automático feito para betta. Porção pequena, na hora marcada. Entre na lista dos 20 fundadores pelo WhatsApp.">
+<meta name="description" content="Alimentadores automáticos feitos para betta: o BettaHora, para um betta, e o BettaHora Betteira, para dois ou três. Entre na lista dos 20 fundadores.">
 <meta name="theme-color" content="#0f4a50">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="BettaHora: na hora certa, na dose certa">
-<meta property="og:description" content="Alimentador automático feito para betta. São 20 lugares na lista de fundadores.">
+<meta property="og:description" content="Alimentadores automáticos para um betta ou para a betteira inteira. São 20 lugares na lista de fundadores.">
 <meta property="og:url" content="https://bettahora.github.io/">
 <meta property="og:image" content="https://bettahora.github.io/midia/compartilhar.jpg">
 <link rel="canonical" href="https://bettahora.github.io/">
@@ -40,7 +40,8 @@ a{color:inherit}
 .abertura>:not(video){position:relative;z-index:1}
 .topo{display:flex;justify-content:space-between;align-items:center;width:100%;padding-block:1.4rem}
 .marca{font-weight:900;font-size:1.5rem;letter-spacing:-.02em;text-decoration:none}
-.topo a:last-child{font-weight:750;text-underline-offset:.25em}
+.topo nav{display:flex;gap:1.75rem}
+.topo nav a{font-weight:750;text-underline-offset:.25em}
 .fala{width:100%;margin-block:auto;padding-block:2rem 4rem}
 .fala h1{font-size:clamp(2.7rem,5.3vw,5.2rem);max-width:10.5em}
 .fala p{max-width:30rem;margin:1.5rem 0 2rem;font-size:1.25rem;line-height:1.45}
@@ -50,6 +51,31 @@ a{color:inherit}
 .problema{padding-block:clamp(5rem,11vw,10rem);display:grid;gap:2rem 5rem}
 .problema p+p{margin-top:1.1rem}
 @media(min-width:60rem){.problema{grid-template-columns:1.25fr 1fr;align-items:end}}
+
+/* modelos */
+.modelos{scroll-margin-top:3rem;padding-bottom:clamp(5rem,10vw,9rem)}
+.modelos>p{max-width:38rem;margin-top:1.25rem;font-size:1.25rem;line-height:1.45}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:3rem clamp(1.5rem,4vw,4rem);margin-top:3rem}
+.modelo{display:grid;grid-template-rows:subgrid;grid-row:span 5;gap:0}
+.modelo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:1.25rem}
+.modelo h3{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:900;font-stretch:112%;letter-spacing:-.02em;margin-top:1.4rem}
+.modelo>p{margin-top:.5rem;max-width:32rem}
+.modelo dl{margin:1.5rem 0 1.75rem}
+.modelo dl div{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;padding:.8rem 0;border-top:2px solid #b7cfd4;line-height:1.4}
+.modelo dt{font-weight:800}
+.modelo dd{color:var(--suave)}
+.modelo .botao{justify-self:start}
+@media(max-width:46rem){.par{grid-template-columns:1fr}.modelo .botao{justify-self:stretch}}
+
+/* betteira */
+.betteira{background:var(--fundo);color:#fff;padding-block:clamp(4.5rem,9vw,8rem)}
+.betteira .miolo{display:grid;gap:2.5rem 5rem;align-items:center}
+.betteira video{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:1.25rem;background:#c9dce0}
+.betteira h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.betteira .abre{margin-top:1.25rem;font-size:1.2rem;line-height:1.45}
+.betteira li{margin-top:1.25rem;color:#d3e6e8}
+.betteira li strong{display:block;color:#fff;font-size:1.2rem;font-weight:850}
+@media(min-width:60rem){.betteira .miolo{grid-template-columns:1.35fr 1fr}}
 
 /* vídeo */
 .filme{background:var(--claro);padding-block:clamp(4rem,8vw,7rem)}
@@ -113,12 +139,20 @@ tbody tr:last-child>:nth-child(3){border-radius:0 0 1.25rem 1.25rem}
 @media(max-width:60rem){.graos{grid-template-columns:repeat(5,1fr);gap:1.4rem .3rem}.graos button{translate:0 calc(var(--y)*.45)}.graos button[aria-pressed=true]{scale:1.1}}
 form{display:grid;grid-template-columns:minmax(0,24rem) auto;gap:1rem;justify-content:start;align-items:end;margin-top:3rem}
 label{font-weight:750}
-input{display:block;width:100%;min-height:3.5rem;margin-top:.45rem;padding:.7rem 1.1rem;border:2px solid transparent;border-radius:.9rem;background:#fff;color:var(--tinta);font:600 1.125rem "Nunito Sans",system-ui,sans-serif}
+fieldset{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:.75rem;margin:0 0 .75rem;padding:0;border:0;min-width:0}
+legend{padding:0;margin-bottom:.6rem;font-weight:750}
+fieldset label{position:relative;cursor:pointer}
+fieldset input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+fieldset span{display:block;height:100%;padding:.8rem 1.3rem;border-radius:.9rem;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45);font-weight:500;line-height:1.35}
+fieldset b{display:block;font-weight:850;font-size:1.15rem}
+fieldset input:checked+span{background:#fff;color:var(--tinta);box-shadow:none}
+fieldset input:focus-visible+span{outline:3px solid var(--coral);outline-offset:3px}
+input:not([type=radio]){display:block;width:100%;min-height:3.5rem;margin-top:.45rem;padding:.7rem 1.1rem;border:2px solid transparent;border-radius:.9rem;background:#fff;color:var(--tinta);font:600 1.125rem "Nunito Sans",system-ui,sans-serif}
 .entra{margin-top:1.25rem;max-width:40rem;color:#d3e6e8}
 #aviso{margin-top:1.1rem;min-height:1.6em;font-weight:650}
 .zap{margin-top:.6rem}
 .zap a{font-weight:850;text-underline-offset:.25em;white-space:nowrap}
-@media(max-width:46rem){form{grid-template-columns:1fr}}
+@media(max-width:46rem){form{grid-template-columns:1fr}fieldset{grid-template-columns:1fr;gap:.6rem}}
 .ganha{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 3rem;margin-top:5rem;padding-top:3rem;border-top:2px solid rgba(255,255,255,.22)}
 .ganha p{margin-top:.4rem;color:#d3e6e8}
 @media(max-width:60rem){.ganha{grid-template-columns:1fr}}
@@ -145,6 +179,7 @@ footer p{max-width:36rem;font-size:1rem}
  .fala h1{font-size:clamp(2.3rem,10.6vw,3.2rem)}
  .fala p{font-size:1.1rem;margin:1rem 0 1.4rem}
  .fala .botao{width:100%}
+ .topo nav a:first-child{display:none}
  .fixo{display:flex;position:fixed;z-index:5;left:1rem;right:1rem;bottom:calc(.9rem + env(safe-area-inset-bottom));box-shadow:0 6px 24px rgba(10,54,59,.35);transition:transform .25s,visibility .25s}
  .fixo.some{transform:translateY(160%);visibility:hidden}
 }
@@ -155,10 +190,10 @@ footer p{max-width:36rem;font-size:1rem}
 
 <header class="abertura">
   <video id="hero" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
-  <div class="topo miolo"><a class="marca" href="#">BettaHora</a><a href="#lista">Lista de fundadores</a></div>
+  <div class="topo miolo"><a class="marca" href="#">BettaHora</a><nav><a href="#modelos">Os dois modelos</a><a href="#lista">Lista de fundadores</a></nav></div>
   <div class="fala miolo">
     <h1>Seu betta come na hora. Mesmo com você longe.</h1>
-    <p>O BettaHora é um alimentador automático feito para betta: solta uma porção pequena de grãos nos horários que você marcar.</p>
+    <p>O BettaHora solta uma porção pequena de grãos nos horários que você marcar. Tem um modelo para um betta só e outro para a betteira.</p>
     <a class="botao" href="#lista">Quero ser fundador</a>
     <small>São 20 lugares. Entrar na lista não custa nada.</small>
   </div>
@@ -173,6 +208,35 @@ footer p{max-width:36rem;font-size:1rem}
   </div>
 </section>
 
+<section class="modelos miolo" id="modelos">
+  <h2>Um betta ou uma betteira?</h2>
+  <p>São dois modelos com o mesmo jeito de funcionar. O que muda é quantos bettas cada um alimenta.</p>
+  <div class="par">
+    <article class="modelo">
+      <img src="midia/modelo-simples.jpg" width="1200" height="900" alt="BettaHora encaixado no vidro de um aquário com um betta">
+      <h3>BettaHora</h3>
+      <p>Para o betta que mora sozinho no aquário.</p>
+      <dl>
+        <div><dt>Bettas</dt><dd>Um</dd></div>
+        <div><dt>Porções</dt><dd>Uma saída, com os horários e o limite por dia que você escolher</dd></div>
+        <div><dt>Aquário</dt><dd>Vidro de 3 a 6 mm, sem moldura e com a borda livre</dd></div>
+      </dl>
+      <a class="botao" href="#lista" data-modelo="BettaHora">Quero o BettaHora</a>
+    </article>
+    <article class="modelo">
+      <img src="midia/modelo-betteira.jpg" width="1200" height="900" alt="BettaHora Betteira encaixado em um aquário com duas divisórias e um betta em cada espaço">
+      <h3>BettaHora Betteira</h3>
+      <p>Para quem cria dois ou três bettas lado a lado, separados por divisórias.</p>
+      <dl>
+        <div><dt>Bettas</dt><dd>Dois ou três, um em cada espaço</dd></div>
+        <div><dt>Porções</dt><dd>Três saídas numeradas, cada betta com a sua quantidade e o seu limite</dd></div>
+        <div><dt>Aquário</dt><dd>Vidro de 3 a 6 mm, espaços de até 10 cm e divisórias que não passam da borda</dd></div>
+      </dl>
+      <a class="botao" href="#lista" data-modelo="BettaHora Betteira">Quero o Betteira</a>
+    </article>
+  </div>
+</section>
+
 <section class="filme" aria-labelledby="t-filme">
   <div class="miolo">
     <div class="filme-topo">
@@ -183,7 +247,7 @@ footer p{max-width:36rem;font-size:1rem}
       </div>
     </div>
     <video id="filme" controls playsinline preload="none" poster="midia/narrado.jpg" src="midia/narrado.mp4"></video>
-    <p class="nota">O vídeo é uma animação feita a partir do projeto 3D. O aplicativo que aparece nele ainda não está pronto.</p>
+    <p class="nota">O vídeo mostra o BettaHora de um betta, em uma animação feita a partir do projeto 3D. O aplicativo que aparece nele ainda não está pronto.</p>
   </div>
 </section>
 
@@ -197,6 +261,21 @@ footer p{max-width:36rem;font-size:1rem}
   </ol>
 </section>
 
+<section class="betteira">
+  <div class="miolo">
+    <video data-clipe="betteira" muted loop playsinline preload="none" poster="midia/betteira.jpg" aria-label="Animação do BettaHora Betteira soltando grãos em três espaços, um para cada betta"></video>
+    <div>
+      <h2>Três bettas. Um pote para encher.</h2>
+      <p class="abre">No Betteira, o mesmo disco passa pelas três saídas e deixa a porção de cada betta no espaço dele.</p>
+      <ul>
+        <li><strong>Cada um come o seu tanto</strong>Dá para programar duas porções para um e uma para os outros. O betta que come mais fica na saída 1.</li>
+        <li><strong>Também serve para dois</strong>Use só as saídas 1 e 2 e deixe a terceira desligada.</li>
+        <li><strong>A mesma ração para todos</strong>O pote é um só. Se um dos bettas precisa de ração diferente, este modelo não serve para ele.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="compara">
   <div class="miolo">
     <h2>Uma porção pequena por vez. Essa é a diferença.</h2>
@@ -204,10 +283,10 @@ footer p{max-width:36rem;font-size:1rem}
     <table>
       <thead><tr><td></td><th scope="col">Alimentador comum de tambor</th><th scope="col">BettaHora</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Quanto cai</th><td>O que passar pela abertura naquele giro</td><td>O que cabe em um furo de 2 mm: de 6 a 9 grãos, pela nossa estimativa</td></tr>
+        <tr><th scope="row">Quanto cai</th><td>O que passar pela abertura naquele giro</td><td>O que cabe em um furo de 2 mm: de 6 a 9 grãos por porção, pela nossa estimativa</td></tr>
         <tr><th scope="row">Como dosa</th><td>Você regula a abertura e testa no olho</td><td>Um disco mede a porção e fecha a saída em seguida</td></tr>
-        <tr><th scope="row">Para quem foi pensado</th><td>Peixes e aquários de vários tamanhos</td><td>Um betta em aquário pequeno</td></tr>
-        <tr><th scope="row">Limite por dia</th><td>Nem sempre tem</td><td>Você escolhe, e ele não passa disso</td></tr>
+        <tr><th scope="row">Para quem foi pensado</th><td>Peixes e aquários de vários tamanhos</td><td>Um betta em aquário pequeno ou, no Betteira, até três separados por divisórias</td></tr>
+        <tr><th scope="row">Limite por dia</th><td>Nem sempre tem</td><td>Você escolhe, e ele não passa disso. No Betteira, um limite para cada betta</td></tr>
       </tbody>
     </table>
     <p class="nota">Comparação com modelos simples de tambor. Os recursos variam de marca para marca. A contagem de grãos do BettaHora ainda será confirmada nos testes.</p>
@@ -230,9 +309,14 @@ footer p{max-width:36rem;font-size:1rem}
   <svg class="onda" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C180 8 330 8 520 34s360 34 540 8 280-22 380-2v30H0z"/></svg>
   <div class="miolo">
     <h2>São 20 grãos. Um deles é o seu.</h2>
-    <p class="intro">A primeira edição do BettaHora terá só 20 unidades numeradas. Ao se inscrever, você entra para a lista de fundadores. Escolha o número que quer e mande pelo WhatsApp.</p>
+    <p class="intro">A primeira edição terá só 20 unidades numeradas, somando os dois modelos. Ao se inscrever, você entra para a lista de fundadores. Escolha o número e o modelo e mande pelo WhatsApp.</p>
     <div class="graos" role="group" aria-label="Escolha o número da sua unidade"></div>
     <form id="form">
+      <fieldset><legend>Qual modelo?</legend>
+        <label><input type="radio" name="modelo" value="BettaHora"><span><b>BettaHora</b>um betta</span></label>
+        <label><input type="radio" name="modelo" value="BettaHora Betteira"><span><b>BettaHora Betteira</b>dois ou três bettas</span></label>
+        <label><input type="radio" name="modelo" value="" checked><span><b>Ainda não sei</b>decido depois</span></label>
+      </fieldset>
       <label>Seu nome<input id="nome" name="nome" autocomplete="given-name" maxlength="40"></label>
       <button class="botao" type="submit">Entrar na lista de fundadores</button>
     </form>
@@ -250,11 +334,12 @@ footer p{max-width:36rem;font-size:1rem}
 <section class="duvidas miolo">
   <h2>Antes de entrar na lista</h2>
   <div>
-    <details open><summary>O BettaHora já está à venda?</summary><p>Ainda não. O desenho está pronto, e agora falta montar e testar as primeiras unidades e criar o aplicativo. A lista serve para avisar você primeiro.</p></details>
+    <details open><summary>Os alimentadores já estão à venda?</summary><p>Ainda não. O desenho dos dois modelos está pronto, e agora falta montar e testar as primeiras unidades e criar o aplicativo. A lista serve para avisar você primeiro.</p></details>
     <details><summary>Preciso pagar para entrar?</summary><p>Não. Entrar na lista é de graça e não obriga você a comprar. Se decidir que não quer mais, é só avisar.</p></details>
     <details><summary>Quando ele chega e quanto vai custar?</summary><p>A data e o preço serão enviados à lista quando os testes terminarem. Preferimos testar primeiro e prometer depois.</p></details>
-    <details><summary>Serve para qualquer ração?</summary><p>Ele foi desenhado para grãos pequenos, com menos de 1 mm. Flocos não funcionam bem nesse mecanismo.</p></details>
-    <details><summary>Serve no meu aquário?</summary><p>O gancho foi desenhado para vidro de 3 a 6 mm, sem moldura e com a borda livre. Se o seu tem tampa ou moldura, mande uma foto pelo WhatsApp.</p></details>
+    <details><summary>Qual modelo eu escolho?</summary><p>Se você tem um betta por aquário, o BettaHora. Se tem dois ou três bettas no mesmo aquário, separados por divisórias, o BettaHora Betteira. Na dúvida, entre na lista marcando “Ainda não sei” e conversamos pelo WhatsApp.</p></details>
+    <details><summary>Serve para qualquer ração?</summary><p>Os dois modelos foram desenhados para grãos pequenos, com menos de 1 mm. Flocos não funcionam bem nesse mecanismo.</p></details>
+    <details><summary>Serve no meu aquário?</summary><p>O gancho foi desenhado para vidro de 3 a 6 mm, sem moldura e com a borda livre. Para o Betteira, cada espaço deve ter até 10 cm de largura, e as divisórias não podem passar da borda do vidro. Se ficar na dúvida, mande uma foto pelo WhatsApp.</p></details>
     <details><summary>O que vocês fazem com o meu nome e número?</summary><p>Usamos só para falar com você sobre o BettaHora. Esta página não guarda nada: seus dados chegam apenas pela mensagem que você envia.</p></details>
   </div>
 </section>
@@ -262,7 +347,7 @@ footer p{max-width:36rem;font-size:1rem}
 
 <footer><div class="miolo">
   <div><strong>BettaHora</strong>Na hora certa, na dose certa.</div>
-  <p>Produto em desenvolvimento. As imagens são ilustrativas e as características podem mudar até o lançamento.</p>
+  <p>Produtos em desenvolvimento. As imagens são ilustrativas e as características podem mudar até o lançamento.</p>
 </div></footer>
 
 <a class="botao fixo some" href="#lista">Quero ser fundador</a>
@@ -323,18 +408,23 @@ for (let i = 1; i <= 20; i++) {
   };
   graos.append(b);
 }
+// "Quero este modelo" já deixa a escolha marcada na lista
+document.querySelectorAll('[data-modelo]').forEach(a => a.addEventListener('click', () => {
+  document.querySelector(`[name=modelo][value="${a.dataset.modelo}"]`).checked = true;
+}));
 document.getElementById('form').onsubmit = e => {
   e.preventDefault();
   const nome = document.getElementById('nome').value.trim();
-  const t = `Olá! Quero entrar na lista de fundadores do BettaHora.${nome ? ` Meu nome é ${nome}.` : ''}${numero ? ` Gostaria do número ${numero}.` : ''}`;
+  const modelo = document.querySelector('[name=modelo]:checked').value;
+  const t = `Olá! Quero entrar na lista de fundadores do BettaHora.${nome ? ` Meu nome é ${nome}.` : ''}${modelo ? ` Quero o modelo ${modelo}.` : ' Ainda não escolhi o modelo.'}${numero ? ` Gostaria do número ${numero}.` : ''}`;
   const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
   if (!window.open(url, '_blank')) location.href = url;
 };
 
-// botão fixo no celular: some na abertura e na lista
+// botão fixo no celular: some na abertura, nos modelos e na lista
 const fixo = document.querySelector('.fixo'), vistos = new Set();
 const vigia = new IntersectionObserver(l => { l.forEach(x => x.isIntersecting ? vistos.add(x.target) : vistos.delete(x.target)); fixo.classList.toggle('some', vistos.size > 0); });
-[document.querySelector('.abertura'), document.getElementById('lista')].forEach(x => vigia.observe(x));
+[document.querySelector('.abertura'), document.getElementById('modelos'), document.getElementById('lista')].forEach(x => vigia.observe(x));
 </script>
 </body>
 </html>
